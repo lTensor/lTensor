@@ -1,16 +1,16 @@
-## Hi there 👋
+## Привет! Я Хамза👋
 
-<!--
-**lTensor/lTensor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Занимаюсь построением архитектуры и SEO-оптимизацией. Увлекаюсь дизайном
 
-Here are some ideas to get you started:
+#### 🛠 Мой основной стек:
+* **Backend:** PHP, MySQL
+* **Frontend:** HTML5, CSS3, JavaScript
+* **Инструменты:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Над чем в основном сейчас работаю:
+* Веб-сервис ТелекомСеть — Сервис для оформления заявок на подключение интернета
+* Оформляю профиль
+
+#### 📫 Как со мной связаться:
+* Telegram: t.me/elTensor
+* Email: hamzcyber375@gmail.com
