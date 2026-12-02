@@ -6,29 +6,21 @@
 
 ### 🛠 Мой основной стек
 
-**Backend:**
-![PHP](https://shields.io)
-![MySQL](https://shields.io)
-
-**Frontend:**
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
+**Backend & Frontend:**
+[![My Skills](https://skillicons.dev)](https://skillicons.dev)
 
 **Инструменты:**
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![VS Code](https://shields.io)
+[![My Tools](https://skillicons.dev)](https://skillicons.dev)
 
 ---
 
 ### 🚀 Над чем сейчас работаю
 
-* **ТелекомСеть** — веб-сервис для автоматизации и оформления заявок на подключение интернета *(если проект публичный — сделай название ссылкой на репозиторий)*.
+[![ТелекомСеть](https://github.com/lTensor/TelecomSet) — веб-сервис для автоматизации и оформления заявок на подключение интернета.
 
 ---
 
 ### 📫 Как со мной связаться
 
-[![Telegram](https://shields.io)](https://t.me)
-[![Gmail](https://shields.io)](mailto:hamzcyber375@gmail.com)
+* **Telegram:** [@elTensor](https://t.me)
+* **Email:** [hamzcyber375@gmail.com](mailto:hamzcyber375@gmail.com)
